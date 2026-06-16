@@ -1,0 +1,15 @@
+{
+  "id": "architecture-explorer",
+  "version": "1.0.0",
+  "name": "Architecture Explorer",
+  "description": "Interactive architecture diagram for Sightline Wastewater system",
+  "documentationUrl": "https://github.com/verily-src/workbench-app-devcontainers",
+  "options": {
+    "cloud": {
+      "type": "string",
+      "enum": ["gcp", "aws"],
+      "default": "gcp",
+      "description": "Cloud provider"
+    }
+  }
+}

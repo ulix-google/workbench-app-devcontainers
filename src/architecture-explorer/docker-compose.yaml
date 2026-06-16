@@ -1,0 +1,14 @@
+services:
+  app:
+    container_name: "application-server"
+    build:
+      context: .
+    restart: always
+    ports:
+      - 80:80
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    external: true
